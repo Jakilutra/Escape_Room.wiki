@@ -2,7 +2,9 @@
 
 ## Introduction
 
-Factorial Escape is an educational space-themed video game in the escape room genre. The game plays within a large room of an abandoned space station, built by earthlings in the year 2200. The player has become trapped there after being forced to dock following an unexpected loss of fuel. Unbeknownst to the player, the space station was comissioned by a multibillionaire who had a passion for permutations. The player is now locked into the room until they've been sufficiently educated and tested in the use of factorials. 
+Factorial Escape is an educational space-themed 2D video game in the escape room genre. 
+
+The game plays within a large room of an abandoned space station, built by earthlings in the year 2200. The player has become trapped there after being forced to dock following an unexpected loss of fuel. Unbeknownst to the player, the space station was comissioned by a multibillionaire who had a passion for permutations. The player is now locked into the room until they've been sufficiently educated and tested in the use of factorials. 
 
 To make matters worse, there's a countdown timer. If the time runs out, the player gets teleported to a section of the room where they must answer easy maths questions (not limited to permutations) to build time back up.  Whenever they have built back 2 minutes or more back on the clock, they can be teleported back to solve the main puzzles. Whenever time runs out again, they will be forced to repeat this process.
 
@@ -11,9 +13,20 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 (Hold up to 9 of each item)
 
-* Timer Refiller – Increments the countdown timer by 10 seconds.
-* Timer Pause – Pauses the countdown timer and you can look through problems, but not do any actions to solve them.
-* Concept Swap – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be pascal's triangle.
+* Timer Refiller (Common Reward) – Increments the countdown timer by 10 seconds.
+* Timer Pause (Common Reward) – Pauses the countdown timer for 1 minute. You can look through problems; but can't do any actions to solve them.
+* Timer Double (Rare Reward) – Doubles the current time of the countdown timer.
+
+* Teleporter Now (Rare Reward) – Teleports you to the maths questions zone.
+* Teleporter Break (Rare Reward after 3 concepts completed) – Breaks the countdown activated teleporter. This has a side effect of increasing the artifical gravity, making the player move slower.
+* Teleporter Repair (Common Reward when Teleporter is Broken) – Restore functionality to the countdown activated teleporter. The player can move normally again, but the teleporter will teleport if and when the countdown timer is at 0.
+
+* Concept Hint (Common Reward) – The player is given a hint roughly corresponding to the problem they are on.
+* Concept Swap (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
+* Concept Expansion (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
+
+Note: Rewards are given when questions are completed witin a fast time, or without errors along the way.
+
 
 ## Additional Modes
 
