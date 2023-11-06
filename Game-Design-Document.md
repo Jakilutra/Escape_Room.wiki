@@ -16,7 +16,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 (Can hold up to 9 of each item)
 
-### Timer-based
+### ⧗ Timer-based
 
 * +⧗ Timer Refiller (Common Reward) – Increments the countdown timer by 10 seconds.
 * !⧗ Timer Pause (Common Reward) – Pauses the countdown timer for 1 minute. You can look through problems; but can't do any actions to solve them.
