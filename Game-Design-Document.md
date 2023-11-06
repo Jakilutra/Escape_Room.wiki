@@ -22,7 +22,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * !⧗ Timer Pause (Common Reward) – Pauses the countdown timer for 1 minute. You can look through problems; but can't do any actions to solve them.
 * 2⧗ Timer Double (Rare Reward) – Doubles the current time of the countdown timer.
 
-### Teleporter-based
+### ✵ Teleporter-based
 
 * N✵ Teleporter Now (Rare Reward) – Teleports you to the maths questions zone.
 * !✵ Teleporter Break (Rare Reward after 3 concepts completed) – Breaks the countdown activated teleporter. This has a side effect of increasing the artifical gravity, making the player move slower.
