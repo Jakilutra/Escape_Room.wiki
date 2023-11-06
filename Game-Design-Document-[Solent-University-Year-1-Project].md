@@ -31,7 +31,7 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 * Concept Swap (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
 * Concept Expansion (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
 
-## Notes
+### Notes
 
 * Rewards are given when questions are completed witin a fast time, or without errors along the way.
 * If the countdown timer is at its maximum, with all concepts complete, and 9 of each item, a special completion screen displays.
