@@ -1,6 +1,6 @@
 # Factorial Escape
 
-## Introduction
+## Overview
 
 Factorial Escape is an educational space-themed 2D video game in the escape room genre. 
 
