@@ -42,5 +42,5 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ## Additional Modes
 
-* Gauntlet Mode – Answer a large set of questions (99) and receive 'score' and 'time taken' measures at the conclusion.
+* Gauntlet Mode – Answer a large set of permutation-related questions/challenges (99) and receive 'score' and 'time taken' measures at the conclusion.
 * Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run.
