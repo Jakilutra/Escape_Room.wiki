@@ -39,8 +39,9 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * Rewards are given when questions are completed witin a fast time, or without errors along the way.
 * If the countdown timer is at its maximum, with all concepts complete, and 9 of each item, a special completion screen displays.
 
-## Additional Modes
+## Game Modes
 
+* Story Mode  – The regular escape room mode. The player will receive a 'time taken' measure each for 1. beating and 2. completing the story mode.
 * Gauntlet Mode – Answer a large set of permutation-related problems (99) and receive 'score' and 'time taken' measures at the conclusion.
-* Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. Time taken will be recorded.
-* Remix Mode – Complete interesting tangential challenges based on the main story mode.
+* Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. Time taken is recorded.
+* Remix Mode – Complete interesting tangential challenges based on the main story mode. Time taken is recorded.
