@@ -13,13 +13,19 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 (Hold up to 9 of each item)
 
+### Timer-based
+
 * Timer Refiller (Common Reward) – Increments the countdown timer by 10 seconds.
 * Timer Pause (Common Reward) – Pauses the countdown timer for 1 minute. You can look through problems; but can't do any actions to solve them.
 * Timer Double (Rare Reward) – Doubles the current time of the countdown timer.
 
+### Teleporter-based
+
 * Teleporter Now (Rare Reward) – Teleports you to the maths questions zone.
 * Teleporter Break (Rare Reward after 3 concepts completed) – Breaks the countdown activated teleporter. This has a side effect of increasing the artifical gravity, making the player move slower.
 * Teleporter Repair (Common Reward when Teleporter is Broken) – Restore functionality to the countdown activated teleporter. The player can move normally again, but the teleporter will teleport if and when the countdown timer is at 0.
+
+### Concept-based
 
 * Concept Hint (Common Reward) – The player is given a hint roughly corresponding to the problem they are on.
 * Concept Swap (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
