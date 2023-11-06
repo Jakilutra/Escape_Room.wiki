@@ -18,7 +18,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ### Timer-based
 
-*+⧗ Timer Refiller (Common Reward) – Increments the countdown timer by 10 seconds.
+* +⧗ Timer Refiller (Common Reward) – Increments the countdown timer by 10 seconds.
 * !⧗ Timer Pause (Common Reward) – Pauses the countdown timer for 1 minute. You can look through problems; but can't do any actions to solve them.
 * 2⧗ Timer Double (Rare Reward) – Doubles the current time of the countdown timer.
 
