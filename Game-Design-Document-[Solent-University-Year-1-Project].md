@@ -31,11 +31,14 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 * Concept Swap (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
 * Concept Expansion (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
 
-Note: Rewards are given when questions are completed witin a fast time, or without errors along the way.
+## Notes
+
+* Rewards are given when questions are completed witin a fast time, or without errors along the way.
+* If the countdown timer is at its maximum, with all concepts complete, and 9 of each item, a special completion screen displays.
 
 
 ## Additional Modes
 
-* Gauntlet Mode – Answer a large set of questions and receive 'score' and 'time taken' measures at the conclusion.
-* Continuous Maths – Answer as many maths questions as you can correctly. 1 incorrect answer will end the run.
+* Gauntlet Mode – Answer a large set of questions (99) and receive 'score' and 'time taken' measures at the conclusion.
+* Continuous Maths – Answer as many maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run.
 
