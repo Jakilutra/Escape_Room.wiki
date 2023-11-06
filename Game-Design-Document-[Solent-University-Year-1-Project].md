@@ -23,7 +23,7 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 * Teleporter Now (Rare Reward) – Teleports you to the maths questions zone.
 * Teleporter Break (Rare Reward after 3 concepts completed) – Breaks the countdown activated teleporter. This has a side effect of increasing the artifical gravity, making the player move slower.
-* Teleporter Repair (Common Reward only appearing when Teleporter is Broken) – Restore functionality to the countdown activated teleporter. The player can move normally again, but the teleporter will teleport if and when the countdown timer is at 0.
+* Teleporter Repair (Common Reward only appearing when Teleporter is Broken) – Restore functionality to the countdown activated teleporter. The player can move normally again, in exchange for the negative of the teleporter.
 
 ### Concept-based
 
