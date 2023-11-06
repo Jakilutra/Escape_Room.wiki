@@ -1,1 +1,1 @@
-Welcome to the Escape_Room wiki!
+Welcome to the wiki for the Escape Room Video Game Project, which I'm doing for in Year 1 at Solent University.
