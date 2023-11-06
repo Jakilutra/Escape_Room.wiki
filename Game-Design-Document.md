@@ -28,11 +28,11 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * Teleporter Break [!✵] (Rare Reward after 3 concepts completed) – Breaks the countdown activated teleporter. This has a side effect of increasing the artifical gravity, making the player move slower.
 * Teleporter Repair [R✵] (Common Reward only appearing when Teleporter is Broken) – Restore functionality to the countdown activated teleporter. The player can move normally again, in exchange for the negative of the teleporter.
 
-### 💡Concept-based
+### ⦿ Concept-based
 
-* Concept Hint [H💡] (Common Reward) – The player is given a hint roughly corresponding to the problem they are on.
-* Concept Swap [S💡](Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
-* Concept Expansion [X💡] (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
+* Concept Hint [H⦿] (Common Reward) – The player is given a hint roughly corresponding to the problem they are on.
+* Concept Swap [S⦿](Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
+* Concept Expansion [X⦿] (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
 
 ### Notes
 
