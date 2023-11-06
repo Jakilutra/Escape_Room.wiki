@@ -42,3 +42,7 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 * Gauntlet Mode – Answer a large set of questions (99) and receive 'score' and 'time taken' measures at the conclusion.
 * Continuous Maths – Answer as many maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run.
 
+## Competition Values
+
+Everything should be relatively easy to complete/collect/max-out given adequate time invested. Minimum time taken should be highly variable depending on the performance taken, though. In other words, everyone can share the dream of being the best completionist or collector, but not the dream of being being the best speedrunner.
+
