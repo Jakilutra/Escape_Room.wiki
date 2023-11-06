@@ -43,5 +43,5 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 * Story Mode  – The regular escape room mode. The player will receive a 'time taken' measure each for 1. beating and 2. completing the story mode.
 * Gauntlet Mode – Answer a large set of permutation-related problems (99) and receive 'score' and 'time taken' measures at the conclusion.
-* Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. 'Score' and 'time taken' is recorded.
-* Remix Mode – Complete interesting tangential challenges based on the main story mode. 'Score' and 'time taken' is recorded.
+* Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. 'Score' and 'time taken' are recorded and displayed.
+* Remix Mode – Complete interesting tangential challenges based on the main story mode. 'Score' and 'time taken' are recorded and displayed.
