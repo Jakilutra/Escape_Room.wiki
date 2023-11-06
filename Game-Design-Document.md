@@ -10,7 +10,7 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 ### Competition Values
 
-Everything should be relatively easy to complete/collect/max-out given adequate time invested. Minimum time taken should be highly variable depending on the performance taken, though. In other words, everyone can share the dream of being the best completionist or collector, but not the dream of being being the best speedrunner.
+Everything should be relatively easy to complete/collect/max-out given adequate time invested. Minimum time taken should be highly variable depending on a player's performance, though. In other words, everyone can share the dream of being the best completionist or collector, but not the dream of being being the best speedrunner.
 
 ## The Inventory 
 
