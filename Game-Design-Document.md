@@ -31,7 +31,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 ### ⦿ Concept-based
 
 * Concept Hint [H⦿] (Common Reward) – The player is given a hint roughly corresponding to the problem they are on.
-* Concept Swap [S⦿] (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
+* Concept Swap [⇆⦿] (Rare Reward after 4 concepts completed) – Swaps the questions for another concept's questions. E.g. one concept might be double factorials, while another's might be Pascal's triangle. You will still have to play through everything to earn a completion checkmark.
 * Concept Expansion [X⦿] (Common Reward after beating the game) – Adds more challenging problems to each concept, that need to be completed to 100% the game.
 
 ### Notes
