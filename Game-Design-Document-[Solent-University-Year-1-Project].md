@@ -11,7 +11,7 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 ## The Inventory 
 
-(Hold up to 9 of each item)
+(Can hold up to 9 of each item)
 
 ### Timer-based
 
