@@ -8,6 +8,9 @@ The game plays within a large room of an abandoned space station, built by earth
 
 To make matters worse, there's a countdown timer. If the time runs out, the player gets teleported to a section of the room where they must answer easy maths questions (not limited to permutations) to build time back up.  Whenever they have built back 2 minutes or more back on the clock, they can be teleported back to solve the main puzzles. Whenever time runs out again, they will be forced to repeat this process.
 
+## Competition Values
+
+Everything should be relatively easy to complete/collect/max-out given adequate time invested. Minimum time taken should be highly variable depending on the performance taken, though. In other words, everyone can share the dream of being the best completionist or collector, but not the dream of being being the best speedrunner.
 
 ## The Inventory 
 
@@ -41,8 +44,3 @@ To make matters worse, there's a countdown timer. If the time runs out, the play
 
 * Gauntlet Mode – Answer a large set of questions (99) and receive 'score' and 'time taken' measures at the conclusion.
 * Continuous Maths – Answer as many maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run.
-
-## Competition Values
-
-Everything should be relatively easy to complete/collect/max-out given adequate time invested. Minimum time taken should be highly variable depending on the performance taken, though. In other words, everyone can share the dream of being the best completionist or collector, but not the dream of being being the best speedrunner.
-
