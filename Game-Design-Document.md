@@ -51,6 +51,10 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. 'Score' and 'time taken' are recorded and displayed.
 * Remix Mode – Complete interesting tangential challenges based on the main story mode. 'Score' and 'time taken' are recorded and displayed.
 
+## Escape Room Birds-eye
+
+![](https://jakilutra.files.wordpress.com/2023/11/img_0988.jpeg)
+
 ## Story Mode (In-Depth Example Plot)
 
 ### Puzzle 1: Intro to Permutations
