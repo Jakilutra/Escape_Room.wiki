@@ -174,7 +174,7 @@ No, it wasn't over. The player was teleported to another section of the room, a 
 "2+3=?"
 "1+7=?"
 
-Additions, subtractions, multiplications, and divisions, they all came at the player for some 90 minutes as they hurried to type in the numbers on their keypad. 10 seconds were restored for each correct answer. The player could have returned after a minute maybe, but they wanted to build so much time up that they'd never have to return again. The clock read 99:99. What does it even mean to have the seconds not rollover? Well it doesn't roll over when 99 is hit. The player teleported back.
+Additions, subtractions, multiplications, and divisions, they all came at the player for some 90 minutes as they hurried to type in the numbers on their keypad. 10 seconds were restored for each correct answer. The player could have returned after a minute maybe, but they wanted to build so much time up that they'd never have to return again. The clock read 99:99. What does it even mean to have the seconds not rollover? Well it doesn't roll over when 99  minutes is hit. The player teleported back.
 
 ### Puzzle 2: Behold the Combinations!
 
