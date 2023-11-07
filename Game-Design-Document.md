@@ -53,7 +53,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ## Escape Room Birds-eye
 
-![](https://jakilutra.files.wordpress.com/2023/11/img_0988.jpeg)
+![](https://jakilutra.files.wordpress.com/2023/11/img_0988-1.jpeg)
 
 ## Story Mode (In-Depth Example Plot)
 
