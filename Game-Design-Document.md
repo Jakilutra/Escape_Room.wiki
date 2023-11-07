@@ -194,6 +194,7 @@ The player found a screen there to boot up a program predictably called "Intro t
 
 ### DLC Puzzle Concepts:
 
+* Derangements
 * Multinomials
 * 1-factorization
 * Superfactorials & Hyperfactorials
