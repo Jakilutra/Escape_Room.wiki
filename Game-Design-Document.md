@@ -178,7 +178,7 @@ Additions, subtractions, multiplications, and divisions, they all came at the pl
 
 ### Puzzle 2: Behold the Combinations!
 
-Now that the player was back in the main zone, he continued to read the message:
+Now that the player was back in the main zone, they continued to read the message:
 
 "Congratulations Player! You have cleared the introduction to Permutations. Next is Combinations! Proceed to the combination of the South and West directions, bordering the Maths Zone to trigger the start of the Combinations Concept."
 
