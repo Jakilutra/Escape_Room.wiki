@@ -75,7 +75,9 @@ with the centre tiles reading: "3! = 3 × 2 × 1 = 6"
 
 [3][!][=][3][×][2][×][1][=][6]
 
-The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears, and the player notices the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer.
+The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears and reappears as a tiny dice-like object in their bag. They press down the face with the symbol "+⧗" on and then notice that the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer and they can store it. 
+
+Meanwhile a new instruction had already appeared: "
 
 
 
