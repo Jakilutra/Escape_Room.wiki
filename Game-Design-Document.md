@@ -67,6 +67,8 @@ As the player enters the large rooom, the door behind them closes. They are trap
 
 The player decides to walk on "1", followed by "2", and followed by "3". As they step on each square, they notice the numbers on them turn green. But when they step on the 4th Square, text appears: "1 permutation found, 5 remaining." The player tries a different order: "1, 3, 2". This time: "2 permutations found, 4 remaining." The player understands that they must exhaustively try all orderings of 1,2,3 to progress. So they attempt to do that, but part way through, they realize they've already stepped on 2 squares that will inevitably lead to a repeated ordering. They decide to go ahead and step on the final square, hoping they won't be punished. A red light just blinks for a second, but everything seems fine otherwise. They go on to complete the 6 permutations for 1, 2, 3. 
 
+#### Part 2
+
 New text replacing the old appears: "Congratulations, player. Hopefully you understand the concept of permutations by now. I leave you with an equation."
 
 The text was then replaced with:
@@ -79,6 +81,8 @@ with the centre tiles reading: "3! = 3 × 2 × 1 = 6"
 
 The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears and reappears as a tiny dice-like object in their bag. They press down the face with the symbol "+⧗" on and then notice that the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer and they can store it. 
 
+#### Part 3
+
 Meanwhile, a new instruction had already appeared: "Show me 2! (2 factorial) with the numbers I give you."
 
 The numbers were:
@@ -88,6 +92,8 @@ The numbers were:
 The player was initially bemused, "what is the meaning of 5 and 7?", they thought. The player, however, eventually steps on 5 and 7, and then 7 and 5, realizing that it didn't matter what the numbers were, it was just about showing a 2! pattern. 
 
 Another reward dropped. This time it was an object with a "?⦿" symbol on. The player put it away for now and concentrated on the next task.
+
+#### Part 4
 
 The text read: "Well done, player, I will give you 5 numbers, you will give me 3!. Nothing Else."
 
@@ -99,7 +105,11 @@ The player wasn't sure how to interpret this, so they just walked from 1 to 9, a
 
 "To solve this problem, you have to only choose 3 numbers and do all the permutations with them, ignoring the other 2."
 
-The player now understood two things: 1. The "?⦿" object gave hints to the player and 2. how to solve the problem. The player went on to finish the problem and received a [!⧗] item and another [+⧗] item.  Meanwhile, the next message was:
+The player now understood two things: 1. The "?⦿" object gave hints to the player and 2. how to solve the problem. The player went on to finish the problem and received a [!⧗] item and another [+⧗] item.  
+
+#### Part 5 & 6
+
+Meanwhile, the next message was:
 
 "Good. Now give me the answer to 4!. Is it 6, 16 or 24?"
 
@@ -124,3 +134,5 @@ Anyway, the player quickly stepped on 24, remembering 4! was 4 × 3 × 2 × 1.
 This time the player got no rewards. "Why didn't I get any this time?", the player wondered.
 
 They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. They then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
+
+#### Part 7
