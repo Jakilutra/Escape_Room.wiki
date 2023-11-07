@@ -200,25 +200,31 @@ If 6 was 4C2, what is 4C0?"
 
 **[1][4][6]**
 
-The player thought it must be like programming where 0 is the starting index, so they chose 1 and sure enough if it was right. They received no reward. Not having much luck this time.
+The player thought it must be like programming where 0 is the starting index, so they chose 1 and sure enough if it was right. They received no reward. "Not having much luck this time", they thought.
 
 #### Part 3: Exploring Other Rows
 
+"If Row 3 is '1, 3, 3, 1', Row 4 is '1, 4, 6, 4, 1,' and Row 5 is '1, 5, ?, ?, 5, 1', what is 5 Choose 3?"
 
+**[6][10][14]**
+
+The player realized that the two on a higher row (lower numbers) seemed to add to a number on a higher row. They then pieced together that 6 + 4 = 10 would logically correspond to 5C3. They stepped on the 10 square and this time got a "?⦿" reward.
+
+#### Part 4: Binomial Formula
 
 
 
 ### Puzzle 3: Allowing Repetition is Key
 
-### Puzzle 4: The Secret of the Double Factorials
+### Puzzle 4: Arise Partial Permutations
 
-### Puzzle 5: Arise Partial Permutations
+### Puzzle 5: The Secret of the Double Factorials
 
 ### DLC Puzzle Concepts:
 
 * Derangements
 * Multinomials
-* Graph 1-factorization
+* Graph 1-factorizations
 * Superfactorials & Hyperfactorials
 * Stirling Numbers
 * Gamma Function
