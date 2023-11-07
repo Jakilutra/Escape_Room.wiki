@@ -54,6 +54,16 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ### Puzzle 1: Intro to Permutations
 
-As the player enters the large rooom, the door behind them closes. They are trapped. On the centre of the floor, they see a large exclamation mark lit up on a square. 
+As the player enters the large rooom, the door behind them closes. They are trapped. On the centre of the floor, they see a large exclamation mark lit up on a square.
 
-Hesitantly, they approach the square. It remains lit up. Is it another trap? The player bravely 
+[!]
+
+ Hesitantly, they approach the square. It remains lit up. Is it another trap? The player bravely walks onto the square. Further text appears. The text reads "Concept 1: An Intro to Permutations." Moments later, 3 squares light up on the floor. Each square has a different number, going from left-to-right: 1, 2, 3.
+
+[1][2][3]
+
+The player decides to walk on "1", followed by "2", and followed by "3". As they step on each square, they notice the numbers on them turn green. But when they step on the 4th Square, text appears: "1 permutation found, 5 remaining." The player tries a different order: "1, 3, 2". This time: "2 permutations found, 4 remaining." The player understands that they must exhaustively try all orderings of 1,2,3 to progress. So they attempt to do that, but part way through, they realize they've already stepped on 2 squares that will inevitably lead to a repeated ordering. They decide to go ahead and step on the final square, hoping they won't be punished. A red light just blinks for a second, but everything seems fine otherwise. They go on to complete the 6 permutations for 1, 2, 3. 
+
+New text replacing the old appears: "Congratulations, player. Hopefully you understand the concept of permutations by now. I leave you with an equation."
+
+
