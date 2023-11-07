@@ -121,4 +121,4 @@ Anyway, the player quickly stepped on 24, remembering 4! was 4 × 3 × 2 × 1.
 
 This time the player got no rewards. "Why didn't I get any this time?", the player wondered.
 
-They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. THey then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
+They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. They then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
