@@ -153,7 +153,7 @@ The player was running out of time. They had to think fast. The player luckily r
 
 The player quickly remembered that 4! was 24, 3! was 6, 2! was 2 and 1! was 1. That meant the sum was 33. They stepped on 33 and this time got a "+⧗" item, which they immediately used to hang on in. After its use, the countdown timer read "00:30" (30 seconds) left.
 
-### Part 9
+#### Part 9
 
 "What is 5! - (4! - 2! - 1!) ?"
 
