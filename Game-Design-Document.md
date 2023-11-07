@@ -165,7 +165,7 @@ This question was not good news for the player. They had to calculate 5!, then t
 
 Before the player could finish reading, the timer reached 0... Whas it all over?
 
-### Maths Zone 
+### Puzzle-Break: The Maths Zone 
 
 No, it wasn't over. The player was teleported to another section of the room, a room within the room. 
 
