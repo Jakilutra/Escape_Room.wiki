@@ -186,6 +186,8 @@ The player found a screen there to boot up a program called "Intro to Combinatio
 
 #### Part 1
 
+### Puzzle 3: The Secret of the Double Factorials.
 
+### Puzzle 4: Arise Permute Function.
 
-
+### Puzzle 5: 1-factorization is here.
