@@ -171,3 +171,13 @@ No, it wasn't over. The player was teleported to another section of the room, a 
 
 "For the punishment of the timer reaching 00:00, you must do arithmetic and basic maths questions to build the timer back up."
 
+"2+3=?"
+"1+7=?"
+
+Additions, subtractions, multiplications, and divisions, they all came at the player for some 90 minutes. The player could have returned after a minute maybe, but they wanted to build so much time up that they'd never have to return again. The clock read 99:99. What does it even mean to have the seconds not rollover? Well it doesn't roll over when 99 is hit. The maximum is 99:99, and when that is hit, it can no longer timer down again. Note that the real time of the run is still recorded.
+
+### Puzzle 2: Behold the Combinations!
+
+
+
+
