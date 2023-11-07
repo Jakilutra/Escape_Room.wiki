@@ -77,8 +77,48 @@ with the centre tiles reading: "3! = 3 × 2 × 1 = 6"
 
 The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears and reappears as a tiny dice-like object in their bag. They press down the face with the symbol "+⧗" on and then notice that the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer and they can store it. 
 
-Meanwhile, a new instruction had already appeared: "
+Meanwhile, a new instruction had already appeared: "Show me 2! (2 factorial) with the numbers I give you."
 
+The numbers were:
 
+**[5][7]**
 
+The player was initially bemused, "what is the meaning of 5 and 7?", they thought. The player, however, eventually steps on 5 and 7, and then 7 and 5, realizing that it didn't matter what the numbers were, it was just about showing a 2! pattern. 
 
+Another reward dropped. This time it was an object with a "?⦿" symbol on. The player put it away for now and concentrated on the next task.
+
+The text read: "Well done, player, I will give you 5 numbers, you will give me 3!. Nothing Else."
+
+The numbers that appeared:
+
+**[1][3][5][7][9]**
+
+The player wasn't sure how to interpret this, so they just walked from 1 to 9, and suddenly along the way, the a permutation was found  after only doing 1, 3, 5. They walked towards 7, but suddenly they saw a red light blink again. They had messed up. They remembered the "?⦿" item in their bag and decided to activate it, upon which it disappeared. Suddenly, some additional text appeared:
+
+"To solve this problem, you have to only choose 3 numbers and do all the permutations with them, ignoring the other 2."
+
+The player now understood two things: 1. The "?⦿" object gave hints to the player and 2. how to solve the problem. The player went on to finish the problem and received a [!⧗] item and another [+⧗] item.  Meanwhile, the next message was:
+
+"Good. Now give me the answer to 4!. Is it 6, 16 or 24?"
+
+**[6][16][24]**
+
+Ignoring the message, the player immediately tried the [!⧗] item and noticed the countdown had stopped at 00:50. They saw a square with an arrow on towards the bottom of the room.
+
+[6][16][24]
+
+[→]
+
+They stepped on it and now saw another question. "Great. Now how do we define 0! again? Is it 0 or 1?"
+
+[0][1]
+
+[←][→]
+
+The player then stepped on the left arrow and it took them back. They realised this was an item to preview the problems. A separate timer had started and soon it reached 1 minute. At that moment, the countdown timer changed to 00:49. Soon, it would reach 0, and the player had no knowledge of what it will do...
+
+Anyway, the player quickly stepped on 24, remembering 4! was 4 × 3 × 2 × 1.
+
+This time the player got no rewards. "Why didn't I get any this time?", the player wondered.
+
+They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. THey then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
