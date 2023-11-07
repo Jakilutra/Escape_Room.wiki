@@ -186,8 +186,14 @@ The player found a screen there to boot up a program called "Intro to Combinatio
 
 #### Part 1
 
-### Puzzle 3: The Secret of the Double Factorials.
+### Puzzle 3: Allowing Repetition is Key
 
-### Puzzle 4: Arise Partial Permutations.
+### Puzzle 4: The Secret of the Double Factorials
 
-### Puzzle 5: The Multinomials are in town.
+### Puzzle 5: Arise Partial Permutations
+
+### DLC Puzzle Concepts:
+
+* Multinomials
+* 1-factorization
+* Superfactorials & Hyperfactorials
