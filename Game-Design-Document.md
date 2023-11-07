@@ -39,9 +39,21 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * Rewards are given when questions are completed witin a fast time, or without errors along the way.
 * If the countdown timer is at its maximum, with all concepts complete, and 9 of each item, a special completion screen displays.
 
+## Controls
+
+* WASD/Arrow Keys for player movement.
+
 ## Game Modes
 
 * Story Mode  – The regular escape room mode. The player will receive a 'time taken' measure each for 1. beating and 2. completing the story mode.
 * Gauntlet Mode – Answer a large set of permutation-related problems (99) and receive 'score' and 'time taken' measures at the conclusion.
 * Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. 'Score' and 'time taken' are recorded and displayed.
 * Remix Mode – Complete interesting tangential challenges based on the main story mode. 'Score' and 'time taken' are recorded and displayed.
+
+## Story Mode (In-Depth)
+
+### Puzzle 1: Intro to Permutations
+
+As the player enters the large rooom, the door behind them closes. They are trapped. On the centre of the floor, they see a large exclamation mark lit up on a square. 
+
+Hesitantly, they approach the square. It remains lit up. Is it another trap? The player bravely 
