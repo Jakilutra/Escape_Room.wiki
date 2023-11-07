@@ -61,13 +61,13 @@ As the player enters the large rooom, the door behind them closes. They are trap
 
  Hesitantly, they approach the square. It remains lit up. Is it another trap? The player bravely walks onto the square. Further text appears. The text reads "Concept 1: An Intro to Permutations." Moments later, 3 squares light up on the floor. Each square has a different number, going from left-to-right: 1, 2, 3.
 
-#### Part 1
+#### Part 1: Introducing Permutations
 
 **[1][2][3]**
 
 The player decides to walk on "1", followed by "2", and followed by "3". As they step on each square, they notice the numbers on them turn green. But when they step on the 4th Square, text appears: "1 permutation found, 5 remaining." The player tries a different order: "1, 3, 2". This time: "2 permutations found, 4 remaining." The player understands that they must exhaustively try all orderings of 1,2,3 to progress. So they attempt to do that, but part way through, they realize they've already stepped on 2 squares that will inevitably lead to a repeated ordering. They decide to go ahead and step on the final square, hoping they won't be punished. A red light just blinks for a second, but everything seems fine otherwise. They go on to complete the 6 permutations for 1, 2, 3. 
 
-#### Part 2
+#### Part 2: Introducing Factorials
 
 New text replacing the old appears: "Congratulations, player. Hopefully you understand the concept of permutations by now. I leave you with an equation."
 
@@ -81,7 +81,7 @@ with the centre tiles reading: "3! = 3 × 2 × 1 = 6"
 
 The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears and reappears as a tiny dice-like object in their bag. They press down the face with the symbol "+⧗" on and then notice that the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer and they can store it. 
 
-#### Part 3
+#### Part 3: Changing the Elements
 
 Meanwhile, a new instruction had already appeared: "Show me 2! (2 factorial) with the numbers I give you."
 
@@ -93,7 +93,7 @@ The player was initially bemused, "what is the meaning of 5 and 7?", they though
 
 Another reward dropped. This time it was an object with a "?⦿" symbol on. The player put it away for now and concentrated on the next task.
 
-#### Part 4
+#### Part 4: The Red Herring
 
 The text read: "Well done, player, I will give you 5 numbers, you will give me 3!. Nothing Else."
 
@@ -107,7 +107,7 @@ The player wasn't sure how to interpret this, so they just walked from 1 to 9, a
 
 The player now understood two things: 1. The "?⦿" object gave hints to the player and 2. how to solve the problem. The player went on to finish the problem and received a [!⧗] item and another [+⧗] item.  
 
-#### Part 5 & 6
+#### Part 5 & 6: Time to Think
 
 Meanwhile, the next message was:
 
@@ -135,7 +135,7 @@ This time the player got no rewards. "Why didn't I get any this time?", the play
 
 They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. They then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
 
-#### Part 7
+#### Part 7: Factorial Division
 
 The text read: "Let's do some division with factorials, what is 6!/3!?"
 
@@ -145,7 +145,7 @@ The possible answers:
 
 The player was running out of time. They had to think fast. The player luckily realized that 6! = 6 × 5 × 4 × 3!. And 6 is 3!, so although one set of 3! is cancelled out if (5 × 4 × 3! × 3!) is divided 3!, that still leaves 5! essentially, which is the answer! The player rushes to 5! and receives a "2⧗" item. They were down to 25 seconds on the clock, so used it straight away, resulting in 50 seconds being back on the clock. The item doubles the countdown time.
 
-#### Part 8
+#### Part 8: Factorial Addition
 
 "What is 1! + 2! + 3! + 4!?"
 
@@ -153,7 +153,7 @@ The player was running out of time. They had to think fast. The player luckily r
 
 The player quickly remembered that 4! was 24, 3! was 6, 2! was 2 and 1! was 1. That meant the sum was 33. They stepped on 33 and this time got a "+⧗" item, which they immediately used to hang on in. After its use, the countdown timer read "00:30" (30 seconds) left.
 
-#### Part 9
+#### Part 9: Factorial Subtraction
 
 "What is 5! - (4! - 2! - 1!) ?"
 
@@ -184,7 +184,29 @@ Now that the player was back in the main zone, they continued to read the messag
 
 The player found a screen there to boot up a program predictably called "Intro to Combinations".
 
-#### Part 1
+#### Part 1: N Choose R
+
+"Out of 4 numbers, choose 2."
+
+**[1][2][3][4][5][6]**
+
+The player realized that they had to stick with 4 numbers everytime they choose a combination. They picked the first 4, and went and picked 1 & 2. They had heard before that order doesn't matter in combinations, so they knew they didn't have to do 2 and then 1. They then went with 1 & 3, 1 & 4, 2 & 3, 2 & 4 and finally 3 & 4. Everything went well and they received a "2⧗", a timer double, something they really had no use for at this point.
+
+#### Part 2: Pascal's Triangle
+
+"Well done, player. Did you know there's a whole row which describes the subset you choose based on a larger set? The row is 1, 4, 6, 4, 1. It's the fourth row of a larger structure often called Pascal's triangle. Pascal's triangle holds all the binomial co-efficients, that is the co-efficients that arise from (a+b)^n. Two variables added together and raised to a nth power. 
+
+If 6 was 4C2, what is 4C0?"
+
+**[1][4][6]**
+
+The player thought it must be like programming where 0 is the starting index, so they chose 1 and sure enough if it was right. They received no reward. Not having much luck this time.
+
+#### Part 3: Exploring Other Rows
+
+
+
+
 
 ### Puzzle 3: Allowing Repetition is Key
 
