@@ -182,7 +182,7 @@ Now that the player was back in the main zone, they continued to read the messag
 
 "Congratulations Player! You have cleared the introduction to Permutations. Next is Combinations! Proceed to the combination of the South and West directions, bordering the Maths Zone to trigger the start of the Combinations Concept."
 
-The player found a screen there to boot up a program called "Intro to Combinations".
+The player found a screen there to boot up a program predictably called "Intro to Combinations".
 
 #### Part 1
 
