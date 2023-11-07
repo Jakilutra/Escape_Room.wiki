@@ -36,6 +36,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ### Notes
 
+* Common Rewards are dropped 50% of the time if the conditions are met, but rare rewards are only dropped 10% of the time.
 * Rewards are given when questions are completed witin a fast time, or without errors along the way.
 * If the countdown timer is at its maximum, with all concepts complete, and 9 of each item, a special completion screen displays.
 
@@ -54,7 +55,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 
 ### Puzzle 1: Intro to Permutations
 
-As the player enters the large rooom, the door behind them closes. They are trapped. On the centre of the floor, they see a large exclamation mark lit up on a square.
+As the player enters the large rooom, the door behind them closes. They are trapped.  A timer starts counting down from 10 minutes. On the centre of the floor, they see a large exclamation mark lit up on a square.
 
 [!]
 
@@ -65,5 +66,17 @@ As the player enters the large rooom, the door behind them closes. They are trap
 The player decides to walk on "1", followed by "2", and followed by "3". As they step on each square, they notice the numbers on them turn green. But when they step on the 4th Square, text appears: "1 permutation found, 5 remaining." The player tries a different order: "1, 3, 2". This time: "2 permutations found, 4 remaining." The player understands that they must exhaustively try all orderings of 1,2,3 to progress. So they attempt to do that, but part way through, they realize they've already stepped on 2 squares that will inevitably lead to a repeated ordering. They decide to go ahead and step on the final square, hoping they won't be punished. A red light just blinks for a second, but everything seems fine otherwise. They go on to complete the 6 permutations for 1, 2, 3. 
 
 New text replacing the old appears: "Congratulations, player. Hopefully you understand the concept of permutations by now. I leave you with an equation."
+
+The text was then replaced with:
+
+"([1-3] = 3 choices) + ([1-2|1-3|2-3] = 2 choices) + ([1|2|3] = 1 choice) = 6 unique permutations"
+
+with the centre tiles reading: "3! = 3 × 2 × 1 = 6"
+
+[3][!][=][3][×][2][×][1][=][6]
+
+The player quickly steps over each square in the equation in the hopes of progression. Before the next problem is sent to the player, a rotating object appears out of nowhere with the symbol "+⧗" on it. The player instinctively runs towards it. As they run into it, it disappears, and the player notices the countdown timer, that was at 4 minutes, suddenly jumps back up to 4:10. The player deduces that this is a reward to earn up back 10 seconds on the timer.
+
+
 
 
