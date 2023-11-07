@@ -51,7 +51,7 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 * Continuous Maths – Answer as many easy maths questions (caps at 999) as you can correctly. 1 incorrect answer will end the run. 'Score' and 'time taken' are recorded and displayed.
 * Remix Mode – Complete interesting tangential challenges based on the main story mode. 'Score' and 'time taken' are recorded and displayed.
 
-## Story Mode (In-Depth)
+## Story Mode (In-Depth Example Plot)
 
 ### Puzzle 1: Intro to Permutations
 
@@ -136,3 +136,38 @@ This time the player got no rewards. "Why didn't I get any this time?", the play
 They then had a guess at 0! and mistakenly went for 0, activating another red light briefly. They then went for 1, and got another [+⧗] item. They used the two of them in their bag, and regained 20 seconds; it was down at 00:30 and now back up to 00:50. How much more did they have to do???
 
 #### Part 7
+
+The text read: "Let's do some division with factorials, what is 6!/3!?"
+
+The possible answers: 
+
+**[5!][4!][3!]**
+
+The player was running out of time. They had to think fast. The player luckily realized that 6! = 6 × 5 × 4 × 3!. And 6 is 3!, so although one set of 3! is cancelled out if (5 × 4 × 3! × 3!) is divided 3!, that still leaves 5! essentially, which is the answer! The player rushes to 5! and receives a "2⧗" item. They were down to 25 seconds on the clock, so used it straight away, resulting in 50 seconds being back on the clock. The item doubles the countdown time.
+
+#### Part 8
+
+"What is 1! + 2! + 3! + 4!?"
+
+**[33][66][99]** 
+
+The player quickly remembered that 4! was 24, 3! was 6, 2! was 2 and 1! was 1. That meant the sum was 33. They stepped on 33 and this time got a "+⧗" item, which they immediately used to hang on in. After its use, the countdown timer read "00:30" (30 seconds) left.
+
+### Part 9
+
+"What is 5! - (4! - 2! - 1!) ?"
+
+**[33][66][99]**
+
+This question was not good news for the player. They had to calculate 5!, then translate everything to numbers: 120 - (24 - 2 - 1). With about 5 seconds to go, they settled on 99 and raced to step on it.
+
+"Congratulations Player! You have cleared the introduction to Permutations. Next is—"
+
+Before the player could finish reading, the timer reached 0... Whas it all over?
+
+### Maths Zone 
+
+No, it wasn't over. The player was teleported to another section of the room, a room within the room. 
+
+"For the punishment of the timer reaching 00:00, you must do arithmetic and basic maths questions to build the timer back up."
+
