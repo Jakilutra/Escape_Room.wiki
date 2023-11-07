@@ -174,9 +174,17 @@ No, it wasn't over. The player was teleported to another section of the room, a 
 "2+3=?"
 "1+7=?"
 
-Additions, subtractions, multiplications, and divisions, they all came at the player for some 90 minutes. The player could have returned after a minute maybe, but they wanted to build so much time up that they'd never have to return again. The clock read 99:99. What does it even mean to have the seconds not rollover? Well it doesn't roll over when 99 is hit. The maximum is 99:99, and when that is hit, it can no longer timer down again. Note that the real time of the run is still recorded.
+Additions, subtractions, multiplications, and divisions, they all came at the player for some 90 minutes as they hurried to type in the numbers on their keypad. 10 seconds were restored for each correct answer. The player could have returned after a minute maybe, but they wanted to build so much time up that they'd never have to return again. The clock read 99:99. What does it even mean to have the seconds not rollover? Well it doesn't roll over when 99 is hit. The player teleported back.
 
 ### Puzzle 2: Behold the Combinations!
+
+Now that the player was back in the main zone, he continued to read the message:
+
+"Congratulations Player! You have cleared the introduction to Permutations. Next is Combinations! Proceed to the combination of the South and West directions, bordering the Maths Zone to trigger the start of the Combinations Concept."
+
+The player found a screen there to boot up a program called "Intro to Combinations".
+
+#### Part 1
 
 
 
