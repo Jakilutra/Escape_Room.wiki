@@ -123,7 +123,7 @@ Ignoring the message, the player immediately tried the [!⧗] item and noticed t
 
 They stepped on it and now saw another question. "Great. Now how do we define 0! again? Is it 0 or 1?"
 
-[0][1]
+**[0][1]**
 
 [←][→]
 
