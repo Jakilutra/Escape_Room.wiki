@@ -302,7 +302,7 @@ The problem felt easy fortunately, so they ~~rushed~~ forced themself over slowl
 
 The player noticed how with two consecutive terms, the denominator cancels out with the numerator of the next: 8!/6! × 6!/4! × 4!/2! × 2!/0!. The player dashed to 8 and received a "→✵" reward. They used it immediately and got teleported to the maths zone. They didn't want to do any basic arithmetic or the like, so they just used the teleporter in the zone to teleport back. Onto the next problem.
 
-### Part 4: Multiplying a Combination. 
+#### Part 4: Multiplying a Combination. 
 
 "What do I have to multiply to get 4P3 from 4C3?"
 
