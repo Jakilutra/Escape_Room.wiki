@@ -332,7 +332,7 @@ They still had to be careful to hit the even numbers. Carefully, they stepped on
 
 #### Part 4: Multifactorials
 
-"I know I introduced it as double factorials, but let's do triple factorials etc. They are called multi-factorials. What is 9!!! ?"
+"I know I introduced it as double factorials, but let's do triple factorials etc. They are called multifactorials. What is 9!!! ?"
 
 **[27][162][729]**
 
