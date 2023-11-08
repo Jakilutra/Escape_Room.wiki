@@ -332,9 +332,9 @@ They still had to be careful to hit the even numbers. Carefully, they stepped on
 
 ### Part 4: Multifactorials
 
-"I know I introduced it as double factorials, but let's do triple factorials etc. They are called multi-factorials. What is 9!!! ?
+"I know I introduced it as double factorials, but let's do triple factorials etc. They are called multi-factorials. What is 9!!! ?"
 
-***[27][162][729]**
+**[27][162][729]**
 
 The player realized it would be 9 × 6 × 3. Since 9 × 3 is 27, it had to be more than that. 6 × 20 is 120, 6 × 7 = 42, so the answer is 162. The player stepped on the 162 square and received another Timer Double (2⧗), as well as a Timer Refiller (+⧗).
 
