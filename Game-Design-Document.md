@@ -232,7 +232,7 @@ The player plugged the numbers in: 10!/(6!×4!) = (10×9×8×7)/4! = 10×3×7 = 
 
 **[0][0][0][1][1][1][1][2]**
 
-The player did as instructed, stepping on 2 lots of 0 squares, followed by stepping on 2 lots of 1 squares. Their job was not done though, so they stepped on a 0 and a 1, and then a 1 and a 0 to cover every permutations. They were rewarded with a Timer Refiller (+⧗), which they used immediately and a Timer Pause (+⧗), which they stored.
+The player did as instructed, stepping on 2 lots of 0 squares, followed by stepping on 2 lots of 1 squares. Their job was not done though, so they stepped on a 0 and a 1, and then a 1 and a 0 to cover every permutation. They were rewarded with a Timer Refiller (+⧗), which they used immediately and a Timer Pause (+⧗), which they stored.
 
 ### Puzzle 4: Arise Partial Permutations
 
