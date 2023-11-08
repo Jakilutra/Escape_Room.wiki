@@ -238,6 +238,22 @@ The player walked over to there and booted up the "Intro to Permutations with Re
 
 The player did as instructed, stepping on 2 lots of 0 squares, followed by stepping on 2 lots of 1 squares. Their job was not done though, so they stepped on a 0 and a 1, and then a 1 and a 0 to cover every permutation. They were rewarded with a Timer Refiller (+⧗), which they used immediately and a Timer Pause (+⧗), which they stored.
 
+#### Part 2: On/Off Switches
+
+"There are 8 switches that can turn on and off. What would the total number of permutations of on/off be?"
+
+**[16][256][65536]**
+
+The player wasn't really concentrating and hurredly stepped on the 16 square. A red light flashed momentarily to indicate they were wrong. They then moved onto 256, the right answer. They eventually reasoned it to be 2^8. 
+
+#### Part 3: The English Alphabet.
+
+"How many possible (legitimate or not) words can be generated with 4 letters A-Z?"
+
+**[4^4][4^26][26^4]**
+
+The player tried to relate the switches to this question. They realized the switch was the letter, something which could be in different states, and the amount of them (4) is what had to be the exponent. They stepped on the 26^4 square. They got another Timer Refiller (+⧗), which they again used straight away.
+
 ### Puzzle 4: Arise Partial Permutations
 
 "Congratulations on clearing another concept. Head over to the Northwest corner this time to initiate your learning of partial permutations. Oh... and something has changed."
