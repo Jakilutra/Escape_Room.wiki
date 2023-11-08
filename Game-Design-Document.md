@@ -226,6 +226,8 @@ The player plugged the numbers in: 10!/(6!×4!) = (10×9×8×7)/4! = 10×3×7 = 
 
 ### Puzzle 3: Allowing Repetition is Key
 
+#### Part 1: Permutations with Repetition
+
 "For these permutations, I allow you to repeat. Repeat 2, 2 times."
 
 **[0][0][0][1][1][1][1][2]**
