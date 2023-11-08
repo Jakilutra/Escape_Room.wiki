@@ -330,7 +330,7 @@ The player already knew this straight away, but they wanted to try out the ⇆�
 
 They still had to be careful to hit the even numbers. Carefully, they stepped on 9, 7, 5, 3, 1. This time they  got a Timer Refiller (+⧗) as a reward.
 
-### Part 4: Multifactorials
+#### Part 4: Multifactorials
 
 "I know I introduced it as double factorials, but let's do triple factorials etc. They are called multi-factorials. What is 9!!! ?"
 
