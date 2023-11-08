@@ -340,7 +340,7 @@ The player realized it would be 9 × 6 × 3. Since 9 × 3 is 27, it had to be mo
 
 "Congratulations player. You have cleared another concept. Report to the North to find the next concept."
 
-### DLC Puzzle Concepts:
+### DLC Puzzle Concepts
 
 * Multinomials
 * Derangements
