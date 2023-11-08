@@ -228,13 +228,37 @@ The player plugged the numbers in: 10!/(6!×4!) = (10×9×8×7)/4! = 10×3×7 = 
 
 #### Part 1: Permutations with Repetition
 
-"For these permutations, I allow you to repeat. Repeat 2, 2 times."
+"For these permutations, I allow you to repeat. Repeat 2, twice."
 
 **[0][0][0][1][1][1][1][2]**
 
 The player did as instructed, stepping on 2 lots of 0 squares, followed by stepping on 2 lots of 1 squares. Their job was not done though, so they stepped on a 0 and a 1, and then a 1 and a 0 to cover every permutation. They were rewarded with a Timer Refiller (+⧗), which they used immediately and a Timer Pause (+⧗), which they stored.
 
 ### Puzzle 4: Arise Partial Permutations
+
+Part 1: Intro to Partial Permutations
+
+"Please choose 2 out of 3, but order matters."
+
+**[1][2][3]**
+
+The player realized this was similar to combinations, but in this case, they had to select 1,2 and 2,1; 2,3 and 3,2; and 1,3 and 3,1 instead of just the 3 combinations. The player received a new item! It had a  "!✵" on it. The player decided to activate it!
+
+"Teleporter Offline. Increasing gravity levels."
+
+"Oh no!", the player thought. The player struggled to move around as they looked at the next problem.
+
+Part 2: N Permute R
+
+"N!/(N-R)! is the formula for N Permute R. Notice how it's like the binomial formula, but the R! is missing. Now calculate 4P2 for me... I mean you."
+
+**[8][12][24]**
+
+The problem felt easy fortunately, so they __rushed__ forced themself over slowly to the 12 square. They were rewarded with a "✚✵" item, which they used immediately. A message flashed up:
+
+"Teleporter Restored. Resuming normal gravity levels."
+
+"Thank you", the player said out loud.
 
 ### Puzzle 5: The Secret of the Double Factorials
 
