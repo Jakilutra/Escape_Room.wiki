@@ -302,6 +302,14 @@ The problem felt easy fortunately, so they ~~rushed~~ forced themself over slowl
 
 The player noticed how with two consecutive terms, the denominator cancels out with the numerator of the next: 8!/6! × 6!/4! × 4!/2! × 2!/0!. The player dashed to 8 and received a "→✵" reward. They used it immediately and got teleported to the maths zone. They didn't want to do any basic arithmetic or the like, so they just used the teleporter in the zone to teleport back. Onto the next problem.
 
+### Part 4: Multiplying a Combination. 
+
+"What do I have to multiply to get 4P3 from 4C3?"
+
+**[2!][3!][4!]**
+
+The player was a bit puzzled at first, pun intended, but they thought back to the differences in the formulae. The binomial formula is divided by r! one more time than the permute one is. So to get back, we have to multiply by 3! in this case. The player walked to the 3! square and received a concept hint (?⦿).
+
 ### Puzzle 5: The Secrets of the Double Factorials
 
 "A 4th concept cleared?! Magnificent! Head in the Southeast direction to learn about double factorials. Also, there's been another change."
