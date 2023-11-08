@@ -260,7 +260,39 @@ The problem felt easy fortunately, so they ~~rushed~~ forced themself over slowl
 
 "Thank you", the player said out loud.
 
+Part 3: Multiplying NPR
+
+"What does 8P2 × 6P2 × 4P2 × 2P2 equal?"
+
+**[2][8][384]**
+
+The player noticed how with two consecutive terms, the denominator cancels out with the numerator of the next: 8!/6! × 6!/4! × 4!/2! × 2!/0!. The player dashed to 8 and received a "→✵" reward. They used it immediately and got teleported to the maths zone. They didn't want to do any basic arithmetic or the like, so they just used the teleporter in the zone to teleport back. Onto the next problem.
+
+Part 4: 
+
+
+
 ### Puzzle 5: The Secret of the Double Factorials
+
+#### Part 1: An Introduction to !!
+
+"If 7!! = 7 × 5 × 3 × 1, what do you think 6!! = ? Convert to a whole number."
+
+**[6][48][720]**
+
+The player guessed it was 6 × 4 × 2, which straight away looked liked it was the middle answer. They stepped over 48 and received a "⇆⦿" reward. They saved it in their bag for now.
+
+#### Part 2: Explaining the Formula
+
+"So essentially if a double factorial is odd, it only multiplies odd numbers; while if it's even, it only multiplies even numbers. The last number multiplied is 1 in the case of an odd one and 2 in the case of an even one. So what would 7!! × 6!! be?"
+
+[6!][7!][8!]
+
+The player realized they'd just act as two parts that multiply together and since 7 was the highest number, it had to be 7!. Once they stepped on the corresponding square, they received another ⇆⦿ reward.
+
+### Part 3: Factorizing with Double Factorials
+
+
 
 ### DLC Puzzle Concepts:
 
