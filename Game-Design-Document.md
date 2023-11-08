@@ -254,7 +254,7 @@ The player realized this was similar to combinations, but in this case, they had
 
 **[8][12][24]**
 
-The problem felt easy fortunately, so they __rushed__ forced themself over slowly to the 12 square. They were rewarded with a "✚✵" item, which they used immediately. A message flashed up:
+The problem felt easy fortunately, so they _rushed_ forced themself over slowly to the 12 square. They were rewarded with a "✚✵" item, which they used immediately. A message flashed up:
 
 "Teleporter Restored. Resuming normal gravity levels."
 
