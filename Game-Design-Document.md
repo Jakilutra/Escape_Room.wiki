@@ -268,7 +268,7 @@ The problem felt easy fortunately, so they ~~rushed~~ forced themself over slowl
 
 The player noticed how with two consecutive terms, the denominator cancels out with the numerator of the next: 8!/6! × 6!/4! × 4!/2! × 2!/0!. The player dashed to 8 and received a "→✵" reward. They used it immediately and got teleported to the maths zone. They didn't want to do any basic arithmetic or the like, so they just used the teleporter in the zone to teleport back. Onto the next problem.
 
-Part 4: 
+#### Part 4: 
 
 
 
@@ -290,7 +290,7 @@ The player guessed it was 6 × 4 × 2, which straight away looked liked it was t
 
 The player realized they'd just act as two parts that multiply together and since 7 was the highest number, it had to be 7!. Once they stepped on the corresponding square, they received another ⇆⦿ reward.
 
-### Part 3: Factorizing with Double Factorials
+#### Part 3: Factorizing with Double Factorials
 
 
 
