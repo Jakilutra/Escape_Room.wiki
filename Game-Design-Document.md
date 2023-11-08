@@ -260,7 +260,7 @@ The problem felt easy fortunately, so they ~~rushed~~ forced themself over slowl
 
 "Thank you", the player said out loud.
 
-Part 3: Multiplying NPR
+#### Part 3: Multiplying NPR
 
 "What does 8P2 × 6P2 × 4P2 × 2P2 equal?"
 
