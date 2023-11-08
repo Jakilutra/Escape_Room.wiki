@@ -248,13 +248,21 @@ The player did as instructed, stepping on 2 lots of 0 squares, followed by stepp
 
 The player wasn't really concentrating and hurredly stepped on the 16 square. A red light flashed momentarily to indicate they were wrong. They then moved onto 256, the right answer. They eventually reasoned it to be 2^8. 
 
-#### Part 3: The English Alphabet.
+#### Part 3: The English Alphabet
 
 "How many possible (legitimate or not) words can be generated with 4 letters A-Z?"
 
 **[4^4][4^26][26^4]**
 
 The player tried to relate the switches to this question. They realized the switch was the letter, something which could be in different states, and the amount of them (4) is what had to be the exponent. They stepped on the 26^4 square. They got another Timer Refiller (+⧗), which they again used straight away.
+
+#### Part 4: Combinations with Repetition
+
+"There's a formula for Combinations with Repetition also. It's (n+r-1)/(r!(n-1)!). In other words, r-1 is added to the n terms. Use it to solve 3C2 with repetitions allowed. Which is it equivalent to, with repetitions not allowed?"
+
+**[3C2][4C2][5C2]**
+
+The player took a while to process the problem, but they eventually realized that n+r-1 would have to be 3+2-1 = 4. With the denominator being adjusted equivalently, that should mean it's 4C2. The player steps on 4C2 and receives another Timer Pause [!⧗] item.
 
 ### Puzzle 4: Arise Partial Permutations
 
