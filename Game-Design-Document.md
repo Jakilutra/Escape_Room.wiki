@@ -240,8 +240,8 @@ The player did as instructed, stepping on 2 lots of 0 squares, followed by stepp
 
 ### DLC Puzzle Concepts:
 
+* Multinomials & Multisets
 * Derangements
-* Multinomials
 * Graph 1-factorizations
 * Superfactorials & Hyperfactorials
 * Stirling Numbers
