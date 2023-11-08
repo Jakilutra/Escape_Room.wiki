@@ -353,4 +353,4 @@ The player realized it would be 9 × 6 × 3. Since 9 × 3 is 27, it had to be mo
 
 * For the double factorials, I was going to come up with more problems for them before jumping to multifactorials, but I couldn't really think of any problem I could verify the answer of easily.
 * While I was familiar with all the concepts I expanded on, and they were basic, designing some of the problems actually helped bring clarity to my understanding of the concepts. 
-* While some of the 'DLC' concepts I'm barely familiar with, I think Multinomials, the generalization of binomial, is quite an easy concept to get across. I also have an interest in graph 1-factorizations because I have hosted lots of online tournaments, including doing round robin scheduling, which is one of the topics that comes up when you analyse them.
+* While some of the 'DLC' concepts I'm barely familiar with, I think Multinomials, the generalization of binomials, is quite an easy concept to get across. I also have an interest in graph 1-factorizations because I have hosted lots of online tournaments, including doing round robin scheduling, which is one of the topics that comes up when you analyse them.
