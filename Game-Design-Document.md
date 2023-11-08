@@ -236,7 +236,7 @@ The player did as instructed, stepping on 2 lots of 0 squares, followed by stepp
 
 ### Puzzle 4: Arise Partial Permutations
 
-Part 1: Intro to Partial Permutations
+#### Part 1: Intro to Partial Permutations
 
 "Please choose 2 out of 3, but order matters."
 
@@ -248,7 +248,7 @@ The player realized this was similar to combinations, but in this case, they had
 
 "Oh no!", the player thought. The player struggled to move around as they looked at the next problem.
 
-Part 2: N Permute R
+#### Part 2: N Permute R
 
 "N!/(N-R)! is the formula for N Permute R. Notice how it's like the binomial formula, but the R! is missing. Now calculate 4P2 for me... I mean you."
 
