@@ -43,6 +43,8 @@ Everything should be relatively easy to complete/collect/max-out given adequate 
 ## Controls
 
 * WASD/Arrow Keys for player movement.
+* Number Keys for answers in the Maths Zone.
+* Space Bar for action button.
 
 ## Game Modes
 
