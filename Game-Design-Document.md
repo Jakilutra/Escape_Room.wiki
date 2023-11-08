@@ -242,6 +242,8 @@ The player did as instructed, stepping on 2 lots of 0 squares, followed by stepp
 
 "Congratulations on clearing another concept. Head over to the Northwest corner this time to initiate your learning of partial permutations. Oh... and something has changed."
 
+The player went there and triggered the loading of the concept.
+
 #### Part 1: Intro to Partial Permutations
 
 "Please choose 2 out of 3, but order matters."
@@ -280,7 +282,9 @@ The player noticed how with two consecutive terms, the denominator cancels out w
 
 ### Puzzle 5: The Secret of the Double Factorials
 
-"A 4th concept cleared?! Magnificent! Head in the South East direction to learn about double factorials."
+"A 4th concept cleared?! Magnificent! Head in the Southeast direction to learn about double factorials. Also, there's been another change."
+
+The player raced there in excitement.
 
 #### Part 1: An Introduction to !!
 
