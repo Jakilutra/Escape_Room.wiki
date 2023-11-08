@@ -318,9 +318,21 @@ The player guessed it was 6 × 4 × 2, which straight away looked liked it was t
 
 The player realized they'd just act as two parts that multiply together and since 7 was the highest number, it had to be 7!. Once they stepped on the corresponding square, they received another ⇆⦿ reward.
 
-#### Part 3: Factorizing with Double Factorials
+#### Part 3: An Easy Challenge Or Not?.
 
+"Construct 9!! by passing through the relevant numbers."
 
+**[1][2][3][4][5][6][7][8][9]**
+
+The player already knew this straight away, but they wanted to try out the ⇆⦿ item. They did so and found another question:
+
+"What is the factorial of 1.5?"
+
+"WTF?!", the player thought. They used the item again and returned to the easy challenge. 
+
+They still had to be careful to hit the even numbers. Carefully, they stepped on 9, 7, 5, 3, 1. This time they  got a Timer Refiller (+⧗) as a reward.
+
+"Congratulations player. You have cleared another concept. Report to the North to find the next concept."
 
 ### DLC Puzzle Concepts:
 
